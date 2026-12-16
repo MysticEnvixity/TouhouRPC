@@ -29,17 +29,8 @@ Make sure the *discord_game_sdk.dll* file is in the same folder as the *TouhouRP
 - Touhou 17 - Wily Beast and Weakest Creature
 - Touhou 18 - Unconnected Marketeers - Trial v0.02a (you must name the game "th18tr.exe")
 - Touhou 18 - Unconnected Marketeers
-- Touhou 19 - Unfinished Dream of All Living Ghost (v1.00a and v1.10c)
-  - Story and Versus presence. The details line shows `Story - Stage N`, `Versus - Round N`, or `Versus - Victory` / `Versus - Defeat` when a match ends.
-  - In Story mode the state line shows both characters with lives/bombs, for example `Ran (5/3) vs Sanae (0/3)`. When the player has 0 lives, the state shows `Game over`.
-  - In Versus mode the state line shows the round score and lives/bombs, for example `Reimu 2 - 1 Marisa (2/3 vs 2/3)`. The number before the slash is lives, and the number after the slash is bombs.
-  - The large image shows the selected character portrait with `Shot: <character>` hover text.
-  - Story mode shows the difficulty badge and full difficulty hover text. Versus mode has no small badge.
-  - Menus show `On the title screen`, `Changing options`, `Viewing achievements`, `Viewing the manual`, `Preparing to play`, and `In the music room:` with the selected track name.
-  - Touhou 19 uses a built-in Discord application ID, so no Discord setup is needed. The Discord Developer Portal app name is limited to 32 characters, so the app name can differ from the full game title.
-  - Touhou 19 has no Extra Stage and no replay mode, so those states are not used.
-  - The v1.00a menu offset is taken from the same menu object layout as v1.10c. It was not tested with a v1.00a executable here.
-- Touhou 20 - Fossilized Wonders (v1.00a)
+- Touhou 19 - Unfinished Dream of All Living Ghost
+- Touhou 20 - Fossilized Wonders
 
 If you want to see other games or fangames supported, contributions are welcome!
 
